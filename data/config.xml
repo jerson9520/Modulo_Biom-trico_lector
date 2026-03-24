@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <general>
+        <request_timeout>30</request_timeout>
+    </general>
+    <device>
+        <base_url>http://192.168.10.3</base_url>
+        <username>admin</username>
+        <password>A1B2C3Inge</password>
+    </device>
+    <filters>
+        <employee_no/>
+        <max_results>10000</max_results>
+    </filters>
+    <output>
+        <xml_mode>valid_today</xml_mode>
+    </output>
+    <cloud>
+        <enabled>false</enabled>
+        <destination_url/>
+        <content_type>application/xml</content_type>
+    </cloud>
+</config>
